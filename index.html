@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 Australian Seniors Benefits Survival Guide</title>
+<meta name="description" content="The Complete Practical Guide to Understanding Government Benefits, Concessions, Rebates, Discounts, and Money-Saving Opportunities for Australian Seniors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0B5CAB;
+  --blue-dark:#094A87;
+  --blue-light:#E8F1FB;
+  --slate:#1E293B;
+  --slate-light:#475569;
+  --amber:#F59E0B;
+  --amber-light:#FEF3C7;
+  --green:#16A34A;
+  --green-light:#DCFCE7;
+  --red:#DC2626;
+  --bg:#FFFFFF;
+  --bg-alt:#F8FAFC;
+  --bg-alt-2:#F1F5F9;
+  --border:#E2E8F0;
+  --text:#1E293B;
+  --text-muted:#64748B;
+  --radius:16px;
+  --radius-sm:10px;
+  --radius-lg:24px;
+  --shadow-sm:0 1px 2px rgba(15,23,42,0.04),0 1px 3px rgba(15,23,42,0.06);
+  --shadow-md:0 4px 6px -1px rgba(15,23,42,0.05),0 2px 4px -2px rgba(15,23,42,0.05);
+  --shadow-lg:0 10px 30px -10px rgba(15,23,42,0.10),0 4px 12px -4px rgba(15,23,42,0.06);
+  --shadow-xl:0 25px 50px -12px rgba(15,23,42,0.15);
+  --shadow-blue:0 20px 50px -12px rgba(11,92,171,0.30);
+  --container:1200px;
+  --transition:0.3s cubic-bezier(0.4,0,0.2,1);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--text);line-height:1.6;background:var(--bg);overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Fraunces',Georgia,serif;line-height:1.15;font-weight:700;color:var(--slate);letter-spacing:-0.02em}
+p{color:var(--text-muted);font-size:17px;line-height:1.7}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+ul{list-style:none}
+
+.container{max-width:var(--container);margin:0 auto;padding:0 24px}
+
+/* Scroll Progress */
+.scroll-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--amber));z-index:1001;width:0;transition:width 0.1s ease}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:'Inter',sans-serif;font-weight:600;font-size:16px;padding:16px 32px;border-radius:12px;cursor:pointer;border:none;transition:all var(--transition);white-space:nowrap;text-align:center}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 4px 14px rgba(11,92,171,0.25)}
+.btn-primary:hover{background:var(--blue-dark);transform:translateY(-2px);box-shadow:0 8px 24px rgba(11,92,171,0.35)}
+.btn-secondary{background:transparent;color:var(--blue);border:2px solid var(--blue)}
+.btn-secondary:hover{background:var(--blue-light);transform:translateY(-1px)}
+.btn-large{padding:20px 44px;font-size:18px;border-radius:14px}
+.btn svg{width:18px;height:18px}
+
+/* Header */
+header{position:fixed;top:0;left:0;width:100%;z-index:1000;transition:all var(--transition);background:rgba(255,255,255,0.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid transparent}
+header.scrolled{border-bottom-color:var(--border);box-shadow:0 1px 20px rgba(15,23,42,0.04)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:700;font-size:20px;color:var(--slate)}
+.logo-icon{width:38px;height:38px;background:var(--blue);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo-icon svg{width:20px;height:20px;color:#fff}
+.nav-links{display:flex;align-items:center;gap:36px}
+.nav-links a{font-size:15px;font-weight:500;color:var(--slate-light);transition:color var(--transition)}
+.nav-links a:hover{color:var(--blue)}
+.nav-cta{display:flex;align-items:center;gap:16px}
+.nav-cta .btn{padding:12px 24px;font-size:15px}
+.mobile-menu-btn{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.mobile-menu-btn svg{width:24px;height:24px;color:var(--slate)}
+
+/* Section base */
+section{padding:100px 0;position:relative}
+.section-tag{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;background:var(--blue-light);color:var(--blue);font-size:13px;font-weight:600;border-radius:100px;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:20px}
+.section-title{font-size:clamp(32px,4.5vw,48px);margin-bottom:16px}
+.section-subtitle{font-size:18px;max-width:640px;margin:0 auto 60px;text-align:center}
+.text-center{text-align:center}
+
+/* Fade In Animation */
+.fade-in{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease,transform 0.7s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+.fade-in-delay-1{transition-delay:0.1s}
+.fade-in-delay-2{transition-delay:0.2s}
+.fade-in-delay-3{transition-delay:0.3s}
+
+/* ===== HERO ===== */
+.hero{padding:140px 0 80px;background:var(--bg);position:relative;overflow:hidden}
+.hero-bg-shape{position:absolute;border-radius:50%;filter:blur(80px);opacity:0.4;pointer-events:none}
+.hero-bg-shape-1{width:500px;height:500px;background:var(--blue-light);top:-100px;right:-100px}
+.hero-bg-shape-2{width:400px;height:400px;background:var(--amber-light);bottom:-150px;left:-100px;opacity:0.3}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;background:var(--amber-light);color:var(--amber);font-size:13px;font-weight:700;border-radius:100px;letter-spacing:0.05em;margin-bottom:24px;border:1px solid rgba(245,158,11,0.2)}
+.hero-badge .dot{width:8px;height:8px;background:var(--amber);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+.hero h1{font-size:clamp(36px,5vw,56px);margin-bottom:20px}
+.hero h1 span{color:var(--blue)}
+.hero-subtitle{font-size:19px;margin-bottom:32px;max-width:520px}
+.hero-checks{display:flex;flex-wrap:wrap;gap:12px 24px;margin-bottom:36px}
+.hero-check{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:var(--slate)}
+.hero-check svg{width:20px;height:20px;color:var(--green);flex-shrink:0}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hero-meta{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--text-muted)}
+.hero-meta svg{width:16px;height:16px}
+
+/* Book Mockup */
+.book-showcase{display:flex;justify-content:center;align-items:center;position:relative}
+.book-float{animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.book{width:300px;height:440px;position:relative;transform:perspective(1500px) rotateY(-18deg) rotateX(2deg);transition:transform 0.6s ease;filter:drop-shadow(0 30px 40px rgba(11,92,171,0.2))}
+.book:hover{transform:perspective(1500px) rotateY(-12deg) rotateX(1deg)}
+.book::before{content:'';position:absolute;left:0;top:0;width:22px;height:100%;background:linear-gradient(to right,rgba(0,0,0,0.35),rgba(0,0,0,0.05),transparent);border-radius:4px 0 0 4px;z-index:3;pointer-events:none}
+.book::after{content:'';position:absolute;right:-10px;top:4px;width:10px;height:calc(100% - 8px);background:repeating-linear-gradient(to bottom,#f1f5f9 0px,#f1f5f9 2px,#cbd5e1 2px,#cbd5e1 3px);border-radius:0 2px 2px 0;transform:skewY(-1deg);box-shadow:1px 0 2px rgba(0,0,0,0.05)}
+.book-cover{width:100%;height:100%;background:linear-gradient(135deg,#0B5CAB 0%,#073d72 100%);border-radius:4px 8px 8px 4px;padding:36px 28px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;box-shadow:0 25px 50px -12px rgba(11,92,171,0.35),inset 0 0 0 1px rgba(255,255,255,0.08)}
+.book-cover::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--amber),transparent)}
+.book-cover-top{display:flex;flex-direction:column;gap:12px}
+.book-edition{font-size:11px;font-weight:700;letter-spacing:0.2em;color:var(--amber);font-family:'Inter',sans-serif}
+.book-accent-line{width:40px;height:2px;background:var(--amber)}
+.book-cover-middle{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.book-country{font-size:11px;font-weight:600;letter-spacing:0.15em;color:rgba(255,255,255,0.5);font-family:'Inter',sans-serif}
+.book-cover-title{font-size:30px;font-weight:800;color:#fff;line-height:1.1;letter-spacing:-0.02em}
+.book-cover-sub{font-size:13px;color:rgba(255,255,255,0.7);line-height:1.5}
+.book-cover-bottom{display:flex;align-items:center;gap:8px;font-size:11px;color:rgba(255,255,255,0.6);font-weight:500}
+.book-cover-bottom svg{width:16px;height:16px;color:var(--amber)}
+
+/* Hero floating badges */
+.hero-floating-badge{position:absolute;background:#fff;border-radius:12px;padding:12px 16px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--slate);z-index:2}
+.hfb-1{top:10%;left:-5%;animation:float 5s ease-in-out infinite}
+.hfb-2{bottom:15%;right:-3%;animation:float 7s ease-in-out infinite 1s}
+.hfb-icon{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hfb-icon svg{width:18px;height:18px}
+.hfb-1 .hfb-icon{background:var(--green-light)}
+.hfb-1 .hfb-icon svg{color:var(--green)}
+.hfb-2 .hfb-icon{background:var(--amber-light)}
+.hfb-2 .hfb-icon svg{color:var(--amber)}
+
+/* ===== TRUST BAR ===== */
+.trust-bar{padding:48px 0;background:var(--bg-alt)}
+.trust-cards{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.trust-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:20px 12px;background:#fff;border-radius:var(--radius);border:1px solid var(--border);transition:all var(--transition)}
+.trust-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:var(--blue-light)}
+.trust-card-icon{width:44px;height:44px;background:var(--blue-light);border-radius:12px;display:flex;align-items:center;justify-content:center}
+.trust-card-icon svg{width:22px;height:22px;color:var(--blue)}
+.trust-card-text{font-size:13px;font-weight:600;color:var(--slate);line-height:1.3}
+
+/* ===== NOT THIS / THIS ===== */
+.not-this-this{background:var(--bg)}
+.ntt-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:40px;align-items:center;max-width:1000px;margin:0 auto}
+.ntt-col{padding:40px;border-radius:var(--radius-lg);position:relative}
+.ntt-bad{background:linear-gradient(180deg,#FEF2F2,#FFFFFF);border:1px solid #FECACA}
+.ntt-good{background:linear-gradient(180deg,#F0FDF4,#FFFFFF);border:1px solid #BBF7D0}
+.ntt-label{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:24px}
+.ntt-bad .ntt-label{color:var(--red)}
+.ntt-good .ntt-label{color:var(--green)}
+.ntt-label svg{width:20px;height:20px}
+.ntt-col h3{font-size:24px;margin-bottom:20px}
+.ntt-list{display:flex;flex-direction:column;gap:14px}
+.ntt-item{display:flex;align-items:flex-start;gap:12px;font-size:16px;line-height:1.5}
+.ntt-item svg{width:22px;height:22px;flex-shrink:0;margin-top:1px}
+.ntt-bad .ntt-item{color:var(--text-muted)}
+.ntt-bad .ntt-item svg{color:var(--red)}
+.ntt-good .ntt-item{color:var(--slate);font-weight:500}
+.ntt-good .ntt-item svg{color:var(--green)}
+.ntt-arrow{display:flex;align-items:center;justify-content:center;width:56px;height:56px;background:var(--blue);border-radius:50%;box-shadow:var(--shadow-blue);flex-shrink:0}
+.ntt-arrow svg{width:24px;height:24px;color:#fff}
+
+/* ===== THE GUIDE ===== */
+.guide-section{background:var(--bg-alt)}
+.guide-showcase{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:center;margin-bottom:80px}
+.guide-showcase .book{width:260px;height:380px;margin:0 auto}
+.guide-showcase .book-cover-title{font-size:26px}
+.guide-content h2{margin-bottom:20px}
+.guide-content p{margin-bottom:16px;font-size:17px}
+.guide-features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature-card{background:#fff;border-radius:var(--radius);padding:28px 24px;border:1px solid var(--border);transition:all var(--transition)}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--blue-light)}
+.feature-card-icon{width:48px;height:48px;background:var(--blue-light);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.feature-card-icon svg{width:24px;height:24px;color:var(--blue)}
+.feature-card h4{font-size:17px;font-family:'Inter',sans-serif;font-weight:700;margin-bottom:8px;color:var(--slate)}
+.feature-card p{font-size:14px;line-height:1.5;margin:0}
+
+/* ===== VALUE STACK ===== */
+.value-stack{background:var(--bg)}
+.vs-container{max-width:640px;margin:0 auto}
+.vs-card{background:#fff;border-radius:var(--radius-lg);border:2px solid var(--border);overflow:hidden;box-shadow:var(--shadow-lg)}
+.vs-header{text-align:center;padding:40px 32px 32px;background:linear-gradient(180deg,var(--blue-light),#fff);border-bottom:1px solid var(--border)}
+.vs-header h3{font-size:28px;margin-bottom:8px}
+.vs-header p{font-size:15px;margin:0}
+.vs-items{padding:32px}
+.vs-item{display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px dashed var(--border)}
+.vs-item:last-child{border-bottom:none}
+.vs-item-name{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:500;color:var(--slate)}
+.vs-item-name svg{width:20px;height:20px;color:var(--green)}
+.vs-item-value{font-size:15px;font-weight:600;color:var(--text-muted)}
+.vs-total{display:flex;align-items:center;justify-content:space-between;padding:20px 0 0;margin-top:8px;border-top:2px solid var(--slate)}
+.vs-total-label{font-size:16px;font-weight:700;color:var(--slate)}
+.vs-total-value{font-size:20px;font-weight:700;color:var(--slate);text-decoration:line-through;text-decoration-color:var(--red)}
+.vs-price-tag{text-align:center;padding:24px 32px 40px}
+.vs-price{font-size:56px;font-weight:800;color:var(--blue);font-family:'Fraunces',serif;line-height:1}
+.vs-price small{font-size:24px;font-weight:600}
+.vs-price-label{font-size:14px;color:var(--text-muted);margin-top:8px}
+.vs-cta{margin-top:24px}
+.vs-note{text-align:center;margin-top:20px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px}
+.vs-note svg{width:16px;height:16px;color:var(--green)}
+
+/* ===== SAVINGS TABLE ===== */
+.savings-section{background:var(--bg-alt)}
+.savings-table{max-width:840px;margin:0 auto;background:#fff;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--border)}
+.savings-row{display:grid;grid-template-columns:1.5fr 2fr 1fr;gap:20px;padding:20px 32px;align-items:center;border-bottom:1px solid var(--border);transition:background var(--transition)}
+.savings-row:hover{background:var(--bg-alt)}
+.savings-row:last-child{border-bottom:none}
+.savings-row-header{background:var(--slate);color:#fff;padding:20px 32px}
+.savings-row-header>div{color:#fff;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:0.05em}
+.savings-row-total{background:var(--green-light);border-bottom:none}
+.savings-row-total>div{font-weight:800}
+.savings-row-total .savings-amount{color:var(--green);font-size:22px}
+.savings-cat{display:flex;align-items:center;gap:12px;font-weight:600;color:var(--slate);font-size:15px}
+.savings-cat-icon{width:36px;height:36px;background:var(--blue-light);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.savings-cat-icon svg{width:18px;height:18px;color:var(--blue)}
+.savings-desc{font-size:14px;color:var(--text-muted);line-height:1.5}
+.savings-amount{font-size:18px;font-weight:700;color:var(--green);text-align:right;font-family:'Fraunces',serif}
+.savings-disclaimer{text-align:center;margin-top:24px;font-size:13px;color:var(--text-muted);display:flex;align-items:center;justify-content:center;gap:8px}
+.savings-disclaimer svg{width:16px;height:16px;color:var(--amber)}
+
+/* ===== WHAT'S INSIDE ===== */
+.inside-section{background:var(--bg)}
+.chapters-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.chapter-card{background:#fff;border-radius:var(--radius);padding:32px 28px;border:1px solid var(--border);transition:all var(--transition);position:relative}
+.chapter-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--blue-light)}
+.chapter-num{position:absolute;top:20px;right:24px;font-size:14px;font-weight:800;color:var(--blue-light);font-family:'Fraunces',serif}
+.chapter-icon{width:52px;height:52px;background:var(--blue-light);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.chapter-icon svg{width:26px;height:26px;color:var(--blue)}
+.chapter-card h4{font-size:18px;font-family:'Inter',sans-serif;font-weight:700;margin-bottom:10px;color:var(--slate)}
+.chapter-card p{font-size:14px;line-height:1.6;margin:0}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials{background:var(--bg-alt)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testimonial-card{background:#fff;border-radius:var(--radius);padding:32px 28px;border:1px solid var(--border);transition:all var(--transition);display:flex;flex-direction:column}
+.testimonial-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.stars{display:flex;gap:4px;margin-bottom:20px}
+.stars svg{width:18px;height:18px;color:var(--amber);fill:var(--amber)}
+.testimonial-text{font-size:16px;line-height:1.7;color:var(--slate);margin-bottom:24px;flex:1;font-style:italic}
+.testimonial-author{display:flex;align-items:center;gap:14px}
+.testimonial-avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--blue-dark));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px;font-family:'Fraunces',serif;flex-shrink:0}
+.testimonial-info h5{font-size:15px;font-weight:700;color:var(--slate);font-family:'Inter',sans-serif}
+.testimonial-info span{font-size:13px;color:var(--text-muted)}
+
+/* ===== ABOUT ===== */
+.about-section{background:var(--bg)}
+.about-grid{display:grid;grid-template-columns:0.8fr 1.2fr;gap:60px;align-items:center;max-width:1000px;margin:0 auto}
+.about-photo{position:relative}
+.about-photo-img{width:100%;aspect-ratio:1;border-radius:var(--radius-lg);background:linear-gradient(135deg,var(--blue-light),var(--amber-light));display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.about-photo-img::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h60v60H0z' fill='none'/%3E%3Cpath d='M30 30m-20 0a20 20 0 1 0 40 0a20 20 0 1 0-40 0' fill='%230B5CAB' opacity='0.05'/%3E%3C/svg%3E")}
+.about-photo-icon{width:80px;height:80px;color:var(--blue);opacity:0.3}
+.about-photo-badge{position:absolute;bottom:-16px;right:-16px;background:#fff;border-radius:14px;padding:12px 20px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:10px}
+.about-photo-badge svg{width:24px;height:24px;color:var(--blue)}
+.about-photo-badge span{font-size:13px;font-weight:600;color:var(--slate)}
+.about-content h2{margin-bottom:20px}
+.about-content p{margin-bottom:16px}
+.about-stats{display:flex;gap:40px;margin-top:32px}
+.about-stat strong{display:block;font-size:32px;font-weight:800;color:var(--blue);font-family:'Fraunces',serif}
+.about-stat span{font-size:14px;color:var(--text-muted)}
+
+/* ===== ORDER SECTION ===== */
+.order-section{background:var(--bg-alt)}
+.order-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;max-width:1000px;margin:0 auto}
+.order-visual{display:flex;justify-content:center;position:relative}
+.order-visual .book{width:280px;height:410px}
+.order-content h2{margin-bottom:20px}
+.order-content>p{margin-bottom:28px}
+.order-includes{display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+.order-include{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:500;color:var(--slate)}
+.order-include svg{width:20px;height:20px;color:var(--green);flex-shrink:0}
+.order-price-box{background:#fff;border-radius:var(--radius);padding:28px;border:1px solid var(--border);margin-bottom:24px}
+.order-price-row{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+.order-price{font-size:48px;font-weight:800;color:var(--blue);font-family:'Fraunces',serif;line-height:1}
+.order-price-old{font-size:20px;color:var(--text-muted);text-decoration:line-through}
+.order-price-tag{display:inline-block;padding:4px 12px;background:var(--green-light);color:var(--green);font-size:12px;font-weight:700;border-radius:100px}
+.order-trust{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px}
+.order-trust-item{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--text-muted)}
+.order-trust-item svg{width:16px;height:16px;color:var(--blue)}
+.order-devices{display:flex;align-items:center;gap:16px;margin-top:24px;padding-top:24px;border-top:1px solid var(--border)}
+.order-devices-label{font-size:13px;color:var(--text-muted);font-weight:500}
+.order-devices-icons{display:flex;gap:12px}
+.order-devices-icons svg{width:22px;height:22px;color:var(--slate-light)}
+
+/* ===== FAQ ===== */
+.faq-section{background:var(--bg)}
+.faq-container{max-width:760px;margin:0 auto}
+.faq-item{background:#fff;border-radius:var(--radius);border:1px solid var(--border);margin-bottom:12px;overflow:hidden;transition:all var(--transition)}
+.faq-item:hover{border-color:var(--blue-light)}
+.faq-item.active{border-color:var(--blue);box-shadow:var(--shadow-md)}
+.faq-question{display:flex;align-items:center;justify-content:space-between;padding:24px 28px;cursor:pointer;font-size:17px;font-weight:600;color:var(--slate);font-family:'Inter',sans-serif}
+.faq-toggle{width:28px;height:28px;background:var(--blue-light);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all var(--transition)}
+.faq-toggle svg{width:16px;height:16px;color:var(--blue);transition:transform var(--transition)}
+.faq-item.active .faq-toggle{background:var(--blue)}
+.faq-item.active .faq-toggle svg{color:#fff;transform:rotate(180deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
+.faq-answer-inner{padding:0 28px 24px;font-size:15px;line-height:1.7;color:var(--text-muted)}
+
+/* ===== FINAL CTA ===== */
+.final-cta{background:var(--slate);position:relative;overflow:hidden;text-align:center;padding:120px 0}
+.final-cta::before{content:'';position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(11,92,171,0.15),transparent 70%);pointer-events:none}
+.final-cta-content{position:relative;z-index:1;max-width:720px;margin:0 auto}
+.final-cta h2{color:#fff;font-size:clamp(32px,5vw,52px);margin-bottom:20px}
+.final-cta p{color:rgba(255,255,255,0.7);font-size:19px;margin-bottom:36px}
+.final-cta .btn-primary{background:var(--blue)}
+.final-cta .btn-primary:hover{background:#fff;color:var(--blue)}
+.final-cta-meta{display:flex;align-items:center;justify-content:center;gap:24px;margin-top:24px;flex-wrap:wrap}
+.final-cta-meta span{display:flex;align-items:center;gap:6px;font-size:14px;color:rgba(255,255,255,0.5)}
+.final-cta-meta svg{width:16px;height:16px;color:var(--amber)}
+
+/* ===== FOOTER ===== */
+footer{background:#0F172A;padding:60px 0 40px}
+.footer-grid{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:32px;margin-bottom:40px}
+.footer-brand .logo{color:#fff;margin-bottom:12px}
+.footer-brand p{font-size:14px;color:rgba(255,255,255,0.5);max-width:320px}
+.footer-links{display:flex;gap:32px;flex-wrap:wrap}
+.footer-links a{font-size:14px;color:rgba(255,255,255,0.6);transition:color var(--transition)}
+.footer-links a:hover{color:#fff}
+.footer-bottom{padding-top:32px;border-top:1px solid rgba(255,255,255,0.1);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer-bottom p{font-size:13px;color:rgba(255,255,255,0.4)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:968px){
+  .nav-links{display:none}
+  .mobile-menu-btn{display:block}
+  .hero{padding:120px 0 60px}
+  .hero-grid{grid-template-columns:1fr;gap:48px;text-align:center}
+  .hero-subtitle{margin-left:auto;margin-right:auto}
+  .hero-checks{justify-content:center}
+  .hero-ctas{justify-content:center}
+  .hero-meta{justify-content:center}
+  .hero-floating-badge{display:none}
+  .book{width:240px;height:350px}
+  .book-cover-title{font-size:24px!important}
+  .trust-cards{grid-template-columns:repeat(2,1fr)}
+  .ntt-grid{grid-template-columns:1fr;gap:24px}
+  .ntt-arrow{transform:rotate(90deg);margin:0 auto}
+  .guide-showcase{grid-template-columns:1fr;gap:40px}
+  .guide-features{grid-template-columns:1fr}
+  .chapters-grid{grid-template-columns:1fr}
+  .testimonials-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr;gap:48px}
+  .order-grid{grid-template-columns:1fr;gap:40px}
+  .savings-row{grid-template-columns:1fr;gap:8px;padding:20px}
+  .savings-row-header{display:none}
+  .savings-amount{text-align:left}
+  section{padding:72px 0}
+  .section-subtitle{margin-bottom:40px}
+}
+
+@media(max-width:640px){
+  .container{padding:0 16px}
+  .trust-cards{grid-template-columns:1fr}
+  .hero h1{font-size:32px}
+  .hero-checks{flex-direction:column;align-items:center}
+  .hero-ctas{flex-direction:column;width:100%}
+  .hero-ctas .btn{width:100%}
+  .about-stats{flex-direction:column;gap:20px}
+  .footer-bottom{flex-direction:column;text-align:center}
+}
+
+/* Mobile menu overlay */
+.mobile-nav{position:fixed;top:0;left:0;width:100%;height:100vh;background:#fff;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;transform:translateX(100%);transition:transform var(--transition)}
+.mobile-nav.open{transform:translateX(0)}
+.mobile-nav a{font-size:20px;font-weight:600;color:var(--slate)}
+.mobile-nav .btn{margin-top:16px}
+.mobile-nav-close{position:absolute;top:24px;right:24px;background:none;border:none;cursor:pointer;padding:8px}
+.mobile-nav-close svg{width:28px;height:28px;color:var(--slate)}
+</style>
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Header -->
+<header id="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </span>
+        Seniors Guide
+      </a>
+      <div class="nav-links">
+        <a href="#guide">The Guide</a>
+        <a href="#inside">What's Inside</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#order">Order</a>
+      </div>
+      <div class="nav-cta">
+        <a href="https://arthurreport.gumroad.com/l/BenefitsSurvivalGuide" class="btn btn-primary">Get the Guide</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <a href="#guide" onclick="closeMobileNav()">The Guide</a>
+  <a href="#inside" onclick="closeMobileNav()">What's Inside</a>
+  <a href="#reviews" onclick="closeMobileNav()">Reviews</a>
+  <a href="#faq" onclick="closeMobileNav()">FAQ</a>
+  <a href="#order" onclick="closeMobileNav()">Order</a>
+  <a href="https://arthurreport.gumroad.com/l/BenefitsSurvivalGuide" class="btn btn-primary btn-large">Get the Guide</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-bg-shape hero-bg-shape-1"></div>
+  <div class="hero-bg-shape hero-bg-shape-2"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-text fade-in">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Updated for 2026
+        </div>
+        <h1>2026 Australian Seniors <span>Benefits Survival Guide</span></h1>
+        <p class="hero-subtitle">Discover government payments, concessions, rebates, discounts, and money-saving opportunities that thousands of Australian seniors overlook every year.</p>
+        <div class="hero-checks">
+          <div class="hero-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Updated for 2026
+          </div>
+          <div class="hero-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Instant Digital Download
+          </div>
+          <div class="hero-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Easy-to-Read Guide
+          </div>
+          <div class="hero-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            7-Day Money-Back Guarantee
+          </div>
+        </div>
+        <div class="hero-ctas">
+          <a href="https://arthurreport.gumroad.com/l/BenefitsSurvivalGuide" class="btn btn-primary btn-large">
+            Get the Guide
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#guide" class="btn btn-secondary btn-large">See What's Inside</a>
+        </div>
+        <div class="hero-meta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Instant access · Read on any device · Just $5
+        </div>
+      </div>
+      <div class="hero-visual fade-in fade-in-delay-2">
+        <div class="book-showcase">
+          <div class="hero-floating-badge hfb-1">
+            <div class="hfb-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            Instant Download
+          </div>
+          <div class="hero-floating-badge hfb-2">
+            <div class="hfb-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L15.09 8.26l6.91 1-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.26l6.91-1L12 2z"/></svg>
+            </div>
+            Rated 4.9/5
+          </div>
+          <div class="book-float">
+            <div class="book">
+              <div class="book-cover">
+                <div class="book-cover-top">
+                  <div class="book-edition">2026 EDITION</div>
+                  <div class="book-accent-line"></div>
+                </div>
+                <div class="book-cover-middle">
+                  <div class="book-country">AUSTRALIA</div>
+                  <div class="book-cover-title">Seniors Benefits Survival Guide</div>
+                  <div class="book-cover-sub">The complete practical guide to government benefits, concessions & rebates</div>
+                </div>
+                <div class="book-cover-bottom">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  Updated for 2026
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<section class="trust-bar" style="padding:48px 0">
+  <div class="container">
+    <div class="trust-cards">
+      <div class="trust-card fade-in">
+        <div class="trust-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><polyline points="21 3 21 8 16 8"/></svg>
+        </div>
+        <div class="trust-card-text">Updated for 2026</div>
+      </div>
+      <div class="trust-card fade-in fade-in-delay-1">
+        <div class="trust-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <div class="trust-card-text">Easy PDF Format</div>
+      </div>
+      <div class="trust-card fade-in fade-in-delay-2">
+        <div class="trust-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10"/><path d="M20.49 15a9 9 0 0 1-14.85 3.36L1 14"/></svg>
+        </div>
+        <div class="trust-card-text">Lifetime Updates</div>
+      </div>
+      <div class="trust-card fade-in fade-in-delay-3">
+        <div class="trust-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="trust-card-text">7-Day Guarantee</div>
+      </div>
+      <div class="trust-card fade-in fade-in-delay-3">
+        <div class="trust-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <div class="trust-card-text">Australia-Wide</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NOT THIS / THIS ===== -->
+<section class="not-this-this" id="guide">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:60px">
+      <span class="section-tag">A Better Way</span>
+      <h2 class="section-title">Stop Searching. Start Saving.</h2>
+      <p class="section-subtitle">You shouldn't need to navigate dozens of websites and confusing jargon to find the benefits you're entitled to.</p>
+    </div>
+    <div class="ntt-grid">
+      <div class="ntt-col ntt-bad fade-in">
+        <div class="ntt-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+          Not This
+        </div>
+        <div class="ntt-list">
+          <div class="ntt-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            Confusing government jargon
+          </div>
+          <div class="ntt-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            Hundreds of websites to navigate
+          </div>
+          <div class="ntt-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            Complicated paperwork and forms
+          </div>
+          <div class="ntt-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            Hours spent on hold
+          </div>
+          <div class="ntt-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            Missing out on money you're owed
+          </div>
+        </div>
+      </div>
+      <div class="ntt-arrow fade-in fade-in-delay-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+      <div class="ntt-col ntt-good fade-in fade-in-delay-2">
+        <div class="ntt-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          This
+        </div>
+        <div class="ntt-list">
+          <div class="ntt-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            One practical, easy-to-read guide
+          </div>
+          <div class="ntt-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Plain-English explanations
+          </div>
+          <div class="ntt-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Simple checklists you can actually use
+          </div>
+          <div class="ntt-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Step-by-step instructions
+          </div>
+          <div class="ntt-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Everything in one place, instantly
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== THE GUIDE ===== -->
+<section class="guide-section">
+  <div class="container">
+    <div class="guide-showcase">
+      <div class="fade-in">
+        <div class="book-showcase">
+          <div class="book">
+            <div class="book-cover">
+              <div class="book-cover-top">
+                <div class="book-edition">2026 EDITION</div>
+                <div class="book-accent-line"></div>
+              </div>
+              <div class="book-cover-middle">
+                <div class="book-country">AUSTRALIA</div>
+                <div class="book-cover-title">Seniors Benefits Survival Guide</div>
+                <div class="book-cover-sub">The complete practical guide to government benefits, concessions & rebates</div>
+              </div>
+              <div class="book-cover-bottom">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Updated for 2026
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="guide-content fade-in fade-in-delay-1">
+        <span class="section-tag">The Guide</span>
+        <h2 class="section-title">One Guide.<br>Hundreds of Ways to Save.</h2>
+        <p>Every year, thousands of Australian seniors miss out on benefits, rebates, and concessions simply because they don't know what's available — or the information is too hard to find.</p>
+        <p>This guide brings it all together in one clear, practical resource. No jargon. No endless searching. Just everything you need, explained simply, with checklists and worksheets you can use today.</p>
+        <a href="https://arthurreport.gumroad.com/l/BenefitsSurvivalGuide" class="btn btn-primary" style="margin-top:12px">
+          Get the Guide — $5
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="guide-features">
+      <div class="feature-card fade-in">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h4>Age Pension</h4>
+        <p>Eligibility, rates, and how to maximise your payments.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-1">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h4>Centrelink</h4>
+        <p>Navigate payments and services with confidence.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-2">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <h4>Energy Rebates</h4>
+        <p>Electricity and gas savings you may not know about.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+        </div>
+        <h4>Concession Cards</h4>
+        <p>What they cover and how to get them.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-1">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <h4>Healthcare</h4>
+        <p>Medical savings, Medicare, and prescription support.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-2">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <h4>Transport</h4>
+        <p>Public transport discounts and travel passes.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+        </div>
+        <h4>Council Discounts</h4>
+        <p>Rate rebates and local council concessions.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-1">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h4>Money Saving</h4>
+        <p>Practical tips to stretch every dollar further.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-2">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+        </div>
+        <h4>Retirement Planning</h4>
+        <p>Smart strategies for a comfortable retirement.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <h4>Benefits Checklists</h4>
+        <p>Tick-box lists to ensure you never miss a thing.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-1">
+        <div class="feature-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h4>Printable Worksheets</h4>
+        <p>Track benefits, savings, and important details.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VALUE STACK ===== -->
+<section class="value-stack">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:60px">
+      <span class="section-tag">Value Stack</span>
+      <h2 class="section-title">Everything You Get</h2>
+      <p class="section-subtitle">One simple payment. Lifetime access. Everything below included.</p>
+    </div>
+    <div class="vs-container fade-in fade-in-delay-1">
+      <div class="vs-card">
+        <div class="vs-header">
+          <h3>The Complete Bundle</h3>
+          <p>Everything you need to maximise your senior benefits</p>
+        </div>
+        <div class="vs-items">
+          <div class="vs-item">
+            <div class="vs-item-name">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              The Complete Guide (2026 Edition)
+            </div>
+            <div class="vs-item-value">$29</div>
+          </div>
+          <div class="vs-item">
+            <div class="vs-item-name">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Benefits Checklist
+            </div>
+            <div class="vs-item-value">$19</div>
+          </div>
+          <div class="vs-item">
+            <div class="vs-item-name">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Centrelink Organizer
+            </div>
+            <div class="vs-item-value">$19</div>
+          </div>
+          <div class="vs-item">
+            <div class="vs-item-name">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Savings Tracker
+            </div>
+            <div class="vs-item-value">$15</div>
+          </div>
+          <div class="vs-item">
+            <div class="vs-item-name">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              State-by-State Benefits List
+            </div>
+            <div class="vs-item-value">$19</div>
+          </div>
+          <div class="vs-item">
+            <div class="vs-item-name">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Lifetime Updates
+            </div>
+            <div class="vs-item-value">$49</div>
+          </div>
+          <div class="vs-item vs-total">
+            <div class="vs-total-label">Total Value</div>
+            <div class="vs-total-value">$150</div>
+          </div>
+        </div>
+        <div class="vs-price-tag">
+          <div class="vs-price"><small>$</small>5</div>
+          <div class="vs-price-label">Today's Price · One-Time Payment</div>
+          <a href="https://arthurreport.gumroad.com/l/BenefitsSurvivalGuide" class="btn btn-primary btn-large vs-cta">
+            Get Instant Access
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <div class="vs-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            7-Day Money-Back Guarantee
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SAVINGS TABLE ===== -->
+<section class="savings-section">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:60px">
+      <span class="section-tag">Real Savings</span>
+      <h2 class="section-title">What You Could Save Each Year</h2>
+      <p class="section-subtitle">These are just some of the potential savings available to eligible Australian seniors.</p>
+    </div>
+    <div class="fade-in fade-in-delay-1">
+      <div class="savings-table">
+        <div class="savings-row savings-row-header">
+          <div>Category</div>
+          <div>What You Save On</div>
+          <div style="text-align:right">Annual Potential</div>
+        </div>
+        <div class="savings-row">
+          <div class="savings-cat">
+            <div class="savings-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            Energy Rebates
+          </div>
+          <div class="savings-desc">Electricity and gas bill rebates and concessions</div>
+          <div class="savings-amount">$300 – $600</div>
+        </div>
+        <div class="savings-row">
+          <div class="savings-cat">
+            <div class="savings-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            </div>
+            Council Discounts
+          </div>
+          <div class="savings-desc">Rate rebates, water, and waste concessions</div>
+          <div class="savings-amount">$200 – $500</div>
+        </div>
+        <div class="savings-row">
+          <div class="savings-cat">
+            <div class="savings-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            Healthcare
+          </div>
+          <div class="savings-desc">Medicare, prescriptions, and medical gaps</div>
+          <div class="savings-amount">$300 – $800</div>
+        </div>
+        <div class="savings-row">
+          <div class="savings-cat">
+            <div class="savings-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            Transport
+          </div>
+          <div class="savings-desc">Public transport, travel passes, and rego</div>
+          <div class="savings-amount">$200 – $600</div>
+        </div>
+        <div class="savings-row">
+          <div class="savings-cat">
+            <div class="savings-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            Utilities
+          </div>
+          <div class="savings-desc">Phone and internet concessions</div>
+          <div class="savings-amount">$100 – $300</div>
+        </div>
+        <div class="savings-row">
+          <div class="savings-cat">
+            <div class="savings-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            </div>
+            Concessions
+          </div>
+          <div class="savings-desc">Various state and federal concession programs</div>
+          <div class="savings-amount">$150 – $400</div>
+        </div>
+        <div class="savings-row savings-row-total">
+          <div class="savings-cat">
+            <div class="savings-cat-icon" style="background:var(--green-light)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--green)"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            Total Potential
+          </div>
+          <div class="savings-desc" style="font-weight:600;color:var(--slate)">Combined yearly savings across all categories</div>
+          <div class="savings-amount">$1,250 – $3,200</div>
+        </div>
+      </div>
+      <div class="savings-disclaimer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        Savings depend on eligibility and personal circumstances. Figures are estimates only.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHAT'S INSIDE ===== -->
+<section class="inside-section" id="inside">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:60px">
+      <span class="section-tag">What's Inside</span>
+      <h2 class="section-title">10 Chapters. Zero Confusion.</h2>
+      <p class="section-subtitle">Each chapter breaks down a key topic into clear, actionable steps.</p>
+    </div>
+    <div class="chapters-grid">
+      <div class="chapter-card fade-in">
+        <div class="chapter-num">01</div>
+        <div class="chapter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h4>Understanding Age Pension</h4>
+        <p>Eligibility criteria, payment rates, income and assets tests, and how to apply step by step.</p>
+      </div>
+      <div class="chapter-card fade-in fade-in-delay-1">
+        <div class="chapter-num">02</div>
+        <div class="chapter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h4>Centrelink Updates</h4>
+        <p>The latest 2026 changes, new payment rates, and what they mean for your wallet.</p>
+      </div>
+      <div class="chapter-card fade-in fade-in-delay-2">
+        <div class="chapter-num">03</div>
+        <div class="chapter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+        </div>
+        <h4>Government Benefits</h4>
+        <p>A complete overview of every federal and state benefit available to Australian seniors.</p>
+      </div>
+      <div class="chapter-card fade-in">
+        <div class="chapter-num">04</div>
+        <div class="chapter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <h4>Healthcare Savings</h4>
+        <p>Medicare, PBS prescriptions, gap concessions, and health fund discounts explained.</p>
+      </div>
+      <div class="chapter-card fade-in fade-in-delay-1">
+        <div class="chapter-num">05</div>
+        <div class="chapter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <h4>Energy Rebates</h4>
+        <p>How to claim electricity, gas, and energy efficiency rebates in your state.</p>
+      </div>
+      <div class="chapter-card fade-in fade-in-delay-2">
+        <div class="chapter-num">06</div>
+        <div class="chapter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+        </div>
+        <h4>Housing Support</h4>
+        <p>Rental assistance, property tax concessions, and home support programs.</p>
+      </div>
+      <div class="chapter-card fade-in">
+        <div class="chapter-num">07</div>
+        <div class="chapter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+        </div>
+        <h4>Concession Cards</h4>
+        <p>Pensioner Concession Card, Senior's Card, and Commonwealth Seniors Health Card.</p>
+      </div>
+      <div class="chapter-card fade-in fade-in-delay-1">
+        <div class="chapter-num">08</div>
+        <div class="chapter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </div>
+        <h4>Avoiding Common Mistakes</h4>
+        <p>The most frequent errors seniors make — and how to avoid losing money.</p>
+      </div>
+      <div class="chapter-card fade-in fade-in-delay-2">
+        <div class="chapter-num">09</div>
+        <div class="chapter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <h4>Annual Checklist</h4>
+        <p>A year-round checklist so you never miss a payment, review, or opportunity.</p>
+      </div>
+      <div class="chapter-card fade-in">
+        <div class="chapter-num">10</div>
+        <div class="chapter-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h4>Emergency Planning</h4>
+        <p>What to have ready, who to contact, and how to protect your benefits in tough times.</p>
+      </div>
+      <div class="chapter-card fade-in fade-in-delay-1" style="background:linear-gradient(135deg,var(--blue),var(--blue-dark));border:none">
+        <div class="chapter-num" style="color:rgba(255,255,255,0.2)">+</div>
+        <div class="chapter-icon" style="background:rgba(255,255,255,0.15)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#fff"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </div>
+        <h4 style="color:#fff">Bonus: Printable Worksheets</h4>
+        <p style="color:rgba(255,255,255,0.8)">Savings tracker, benefits organizer, and checklists you can print and use today.</p>
+      </div>
+      <div class="chapter-card fade-in fade-in-delay-2" style="background:linear-gradient(135deg,var(--slate),#0F172A);border:none">
+        <div class="chapter-num" style="color:rgba(255,255,255,0.2)">+</div>
+        <div class="chapter-icon" style="background:rgba(245,158,11,0.2)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--amber)"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10"/><path d="M20.49 15a9 9 0 0 1-14.85 3.36L1 14"/></svg>
+        </div>
+        <h4 style="color:#fff">Bonus: Lifetime Updates</h4>
+        <p style="color:rgba(255,255,255,0.8)">Get every future update free. As rules change, your guide stays current.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials" id="reviews">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:60px">
+      <span class="section-tag">Reviews</span>
+      <h2 class="section-title">Why People Love It</h2>
+      <p class="section-subtitle">Real feedback from Australian seniors who use the guide.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-in">
+        <div class="stars">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testimonial-text">"I had no idea I was eligible for so many rebates. The energy section alone saved me over $400 this year. This guide paid for itself a hundred times over."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">M</div>
+          <div class="testimonial-info">
+            <h5>Margaret T.</h5>
+            <span>Brisbane, QLD</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in fade-in-delay-1">
+        <div class="stars">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testimonial-text">"Finally, something written in plain English. I'd been going in circles with Centrelink for months. The step-by-step instructions made it so simple. Wish I'd found this sooner."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">R</div>
+          <div class="testimonial-info">
+            <h5>Robert H.</h5>
+            <span>Geelong, VIC</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in fade-in-delay-2">
+        <div class="stars">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testimonial-text">"I bought this for my parents and they were amazed. The checklists are brilliant — they just tick things off and know exactly what to apply for. Best $5 I've ever spent."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">J</div>
+          <div class="testimonial-info">
+            <h5>Janet W.</h5>
+            <span>Newcastle, NSW</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about-section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-photo fade-in">
+        <div class="about-photo-img">
+          <svg class="about-photo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div class="about-photo-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Independent & Unbiased</span>
+        </div>
+      </div>
+      <div class="about-content fade-in fade-in-delay-1">
+        <span class="section-tag">About</span>
+        <h2 class="section-title">Built to Make Benefits Simple</h2>
+        <p>This guide was created because too many Australian seniors are missing out on money they're entitled to — not because they don't qualify, but because the system is confusing, fragmented, and hard to navigate.</p>
+        <p>Our mission is simple: take everything a senior needs to know about government benefits, concessions, and rebates, and put it in one clear, practical guide that anyone can follow.</p>
+        <p>No affiliations. No bias. No jargon. Just honest, practical information designed to help you keep more of your money.</p>
+        <div class="about-stats">
+          <div class="about-stat">
+            <strong>2026</strong>
+            <span>Fully updated edition</span>
+          </div>
+          <div class="about-stat">
+            <strong>10+</strong>
+            <span>Topics covered</span>
+          </div>
+          <div class="about-stat">
+            <strong>$5</strong>
+            <span>One-time payment</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ORDER ===== -->
+<section class="order-section" id="order">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:60px">
+      <span class="section-tag">Order Now</span>
+      <h2 class="section-title">Get Your Guide Today</h2>
+      <p class="section-subtitle">Instant digital download. Read on any device. Just $5.</p>
+    </div>
+    <div class="order-grid">
+      <div class="order-visual fade-in">
+        <div class="book-float">
+          <div class="book">
+            <div class="book-cover">
+              <div class="book-cover-top">
+                <div class="book-edition">2026 EDITION</div>
+                <div class="book-accent-line"></div>
+              </div>
+              <div class="book-cover-middle">
+                <div class="book-country">AUSTRALIA</div>
+                <div class="book-cover-title">Seniors Benefits Survival Guide</div>
+                <div class="book-cover-sub">The complete practical guide to government benefits, concessions & rebates</div>
+              </div>
+              <div class="book-cover-bottom">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Updated for 2026
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="order-content fade-in fade-in-delay-1">
+        <div class="order-includes">
+          <div class="order-include">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Complete 2026 Guide (PDF format)
+          </div>
+          <div class="order-include">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Printable checklists & worksheets
+          </div>
+          <div class="order-include">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            State-by-state benefits list
+          </div>
+          <div class="order-include">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Lifetime updates included
+          </div>
+          <div class="order-include">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            7-day money-back guarantee
+          </div>
+        </div>
+        <div class="order-price-box">
+          <div class="order-price-row">
+            <div class="order-price">$5</div>
+            <div class="order-price-old">$150</div>
+            <div class="order-price-tag">Save 97%</div>
+          </div>
+          <a href="https://arthurreport.gumroad.com/l/BenefitsSurvivalGuide" class="btn btn-primary btn-large" style="width:100%">
+            Get Instant Access
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <div class="order-trust">
+            <div class="order-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+              Secure payment
+            </div>
+            <div class="order-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Instant download
+            </div>
+            <div class="order-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              7-day guarantee
+            </div>
+          </div>
+          <div class="order-devices">
+            <span class="order-devices-label">Works on:</span>
+            <div class="order-devices-icons">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:60px">
+      <span class="section-tag">FAQ</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Everything you need to know before you buy.</p>
+    </div>
+    <div class="faq-container fade-in fade-in-delay-1">
+      <div class="faq-item">
+        <div class="faq-question">
+          Is this an official government publication?
+          <div class="faq-toggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            No. This is an independent, privately published guide. It is not affiliated with or endorsed by any government department. It's designed to simplify and consolidate publicly available information into one easy-to-read resource.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          Who is this guide for?
+          <div class="faq-toggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            This guide is for Australian seniors, retirees, and anyone approaching retirement age who wants to understand and maximise their government benefits, concessions, and discounts. It's also helpful for family members helping their parents navigate the system.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          Is it updated for 2026?
+          <div class="faq-toggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes. The 2026 edition reflects the most current payment rates, eligibility criteria, and program changes. Your purchase also includes lifetime updates, so you'll always have access to the latest version.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          Can I print it?
+          <div class="faq-toggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Absolutely. The guide comes in PDF format and is fully printable. The checklists and worksheets are designed specifically to be printed and filled in by hand if you prefer.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          How do I receive it?
+          <div class="faq-toggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            After your secure payment is processed, you'll receive instant access to download the guide as a PDF. You can read it on your phone, tablet, or computer, and print it if you wish. No waiting — everything is immediate.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          What is your refund policy?
+          <div class="faq-toggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            We offer a 7-day money-back guarantee. If you're not satisfied with the guide for any reason, simply contact us within 7 days of purchase and we'll issue a full refund — no questions asked.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="final-cta">
+  <div class="container">
+    <div class="final-cta-content fade-in">
+      <h2>Stop Missing Benefits You May Already Be Entitled To.</h2>
+      <p>For the price of a cup of coffee, get the complete guide that could save you hundreds — or thousands — every year. Instant download. 7-day guarantee.</p>
+      <a href="https://arthurreport.gumroad.com/l/BenefitsSurvivalGuide" class="btn btn-primary btn-large">
+        Get the Guide — $5
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <div class="final-cta-meta">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Instant Download</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Updated for 2026</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> 7-Day Guarantee</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+          Seniors Guide
+        </div>
+        <p>The complete practical guide to understanding government benefits, concessions, rebates, and money-saving opportunities for Australian seniors.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#guide">The Guide</a>
+        <a href="#inside">What's Inside</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#order">Order</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Australian Seniors Benefits Survival Guide. All rights reserved.</p>
+      <p>This is an independent guide and is not affiliated with any government department.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Scroll Progress
+const scrollProgress = document.getElementById('scrollProgress');
+window.addEventListener('scroll', () => {
+  const scrollTop = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = (scrollTop / docHeight) * 100;
+  scrollProgress.style.width = progress + '%';
+});
+
+// Header scroll effect
+const header = document.getElementById('header');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 20) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+});
+
+// Fade-in animation on scroll
+const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+const fadeObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, observerOptions);
+document.querySelectorAll('.fade-in').forEach(el => fadeObserver.observe(el));
+
+// FAQ Accordion
+document.querySelectorAll('.faq-item').forEach(item => {
+  const question = item.querySelector('.faq-question');
+  const answer = item.querySelector('.faq-answer');
+  question.addEventListener('click', () => {
+    const isActive = item.classList.contains('active');
+    // Close all
+    document.querySelectorAll('.faq-item').forEach(otherItem => {
+      otherItem.classList.remove('active');
+      otherItem.querySelector('.faq-answer').style.maxHeight = null;
+    });
+    // Open clicked if it was closed
+    if (!isActive) {
+      item.classList.add('active');
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    }
+  });
+});
+
+// Mobile menu
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const mobileNav = document.getElementById('mobileNav');
+const mobileNavClose = document.getElementById('mobileNavClose');
+
+mobileMenuBtn.addEventListener('click', () => {
+  mobileNav.classList.add('open');
+  document.body.style.overflow = 'hidden';
+});
+
+function closeMobileNav() {
+  mobileNav.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+mobileNavClose.addEventListener('click', closeMobileNav);
+mobileNav.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (!link.href.includes('gumroad')) {
+      closeMobileNav();
+    }
+  });
+});
+
+// Smooth scroll offset for fixed header
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const targetId = this.getAttribute('href');
+    if (targetId === '#') return;
+    const target = document.querySelector(targetId);
+    if (target) {
+      e.preventDefault();
+      const headerHeight = 72;
+      const targetPosition = target.getBoundingClientRect().top + window.scrollY - headerHeight;
+      window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
